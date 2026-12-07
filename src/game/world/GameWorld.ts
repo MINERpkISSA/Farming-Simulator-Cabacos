@@ -54,6 +54,7 @@ export class GameWorld {
                 0,
                 0
             ) as Phaser.Tilemaps.TilemapLayer;
+            visibleMapLayer.setSkipCull(false);
             const tiledDepthProperty = mapLayerInfo.properties?.find(
                 (property: { name?: string }) => property.name === 'gamemaker_depth'
             );
