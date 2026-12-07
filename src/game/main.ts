@@ -16,8 +16,8 @@ import { SettingsMenu } from './scenes/SettingsMenu';
 //  https://docs.phaser.io/api-documentation/typedef/types-core#gameconfig
 const config: Phaser.Types.Core.GameConfig = {
     type: AUTO,
-    width: 1280,
-    height: 720,
+    width: 1024,
+    height: 576,
     parent: 'game-container',
     pixelArt: true,
     render: {
