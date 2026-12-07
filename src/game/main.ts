@@ -41,7 +41,8 @@ const config: Phaser.Types.Core.GameConfig = {
     },
     scale: {
         mode: Scale.ENVELOP,
-        autoCenter: Scale.CENTER_BOTH
+        autoCenter: Scale.CENTER_BOTH,
+        zoom: 1
     },
     scene: [
         Boot,
