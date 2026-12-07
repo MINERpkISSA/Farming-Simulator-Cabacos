@@ -25,12 +25,16 @@ const config: Phaser.Types.Core.GameConfig = {
         pixelArt: true,
         roundPixels: true
     },
+    fps: {
+        target: 60
+    },
     audio: {
         noAudio: true
     },
     physics: {
         default: 'arcade',
         arcade: {
+            fps: 60,
             gravity: { x: 0, y: 0 },
             debug: false
         }
