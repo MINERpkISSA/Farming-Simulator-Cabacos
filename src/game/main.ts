@@ -40,7 +40,7 @@ const config: Phaser.Types.Core.GameConfig = {
         }
     },
     scale: {
-        mode: Scale.FIT,
+        mode: Scale.RESIZE,
         autoCenter: Scale.CENTER_BOTH,
         zoom: 1
     },
