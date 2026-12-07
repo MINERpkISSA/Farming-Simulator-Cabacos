@@ -81,41 +81,7 @@ export function createTextButton(
         onClick();
     };
 
-    let lastPointerUpAt = Number.NEGATIVE_INFINITY;
-    button.on('pointerup', () => {
-        lastPointerUpAt = performance.now();
-        activate();
-    });
-
-    const canvas = scene.game.canvas;
-    const handleCanvasClick = (event: MouseEvent) => {
-        if (performance.now() - lastPointerUpAt < 500 || !scene.sys.isActive()) {
-            return;
-        }
-
-        let parent: GameObjects.Container | null = button;
-        while (parent) {
-            if (!parent.visible || !parent.active) {
-                return;
-            }
-
-            parent = parent.parentContainer;
-        }
-
-        const canvasBounds = canvas.getBoundingClientRect();
-        const x = (event.clientX - canvasBounds.left) * scene.scale.width / canvasBounds.width;
-        const y = (event.clientY - canvasBounds.top) * scene.scale.height / canvasBounds.height;
-
-        if (button.getBounds().contains(x, y)) {
-            activate();
-        }
-    };
-
-    // Phaser buttons share one canvas, so use its native click as a fallback.
-    canvas.addEventListener('click', handleCanvasClick);
-    scene.events.once('shutdown', () => {
-        canvas.removeEventListener('click', handleCanvasClick);
-    });
+    button.on('pointerup', activate);
 
     return button;
 }
