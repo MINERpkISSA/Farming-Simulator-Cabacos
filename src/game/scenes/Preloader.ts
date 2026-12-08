@@ -127,7 +127,7 @@ export class Preloader extends Scene {
         this.anims.create({
             key: 'walk',
             frames: this.anims.generateFrameNumbers('walk', { start: 0, end: 7 }),
-            frameRate: 8,
+            frameRate: 12,
             repeat: -1
         });
         this.scene.start('MainMenu');

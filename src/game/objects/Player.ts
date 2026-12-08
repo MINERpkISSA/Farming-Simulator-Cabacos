@@ -4,7 +4,7 @@ import { playSound } from '../services/SoundService';
 
 export class Player {
     sprite: Physics.Arcade.Sprite;
-    readonly speed = 80;
+    readonly speed = 120;
     private lastStepTime = 0;
 
     constructor(private scene: Scene, x: number, y: number) {

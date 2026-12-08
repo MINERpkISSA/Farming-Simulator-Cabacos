@@ -117,7 +117,7 @@ export class GameWorld {
 
         this.camera.setZoom(2);
         this.camera.setBounds(0, 0, this.map.widthInPixels, this.map.heightInPixels);
-        this.camera.startFollow(this.player.sprite, true, 0.08, 0.08);
+        this.camera.startFollow(this.player.sprite, true, 1, 1);
     }
 
     resize(): void {
